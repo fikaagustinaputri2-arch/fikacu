@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dari fikacantikimut untuk yang pernah aku jadiin harapan terakhir dihidupku ❤️</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fad0c4 100%);
+      overflow-x: hidden;
+      overflow-y: auto;
+      padding: 28px 18px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-radius: 24px;
+      padding: 34px 26px;
+      max-width: 520px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 45px rgba(214, 51, 108, 0.22);
+      position: relative;
+      z-index: 5;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #ffe5ec;
+      color: #c9184a;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .photo-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .photo-frame {
+      aspect-ratio: 1 / 1;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 3px solid #ffccd5;
+      box-shadow: 0 8px 18px rgba(201, 24, 74, 0.14);
+      background: #fff0f3;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .heart {
+      font-size: 38px;
+      animation: pulse 1.3s infinite ease-in-out;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.18); }
+    }
+
+    h1 {
+      color: #c9184a;
+      font-size: 1.48rem;
+      margin-bottom: 16px;
+      line-height: 1.35;
+    }
+
+    .message-box {
+      text-align: left;
+      background: #fff8fa;
+      border: 1px solid #ffd6e0;
+      border-radius: 18px;
+      padding: 20px 18px;
+      margin-bottom: 24px;
+      max-height: 360px;
+      overflow-y: auto;
+    }
+
+    .message-box p {
+      color: #3f3d56;
+      font-size: 0.95rem;
+      line-height: 1.75;
+      margin-bottom: 14px;
+    }
+
+    .message-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .spirit-note {
+      padding-top: 12px;
+      border-top: 1px dashed #ffb3c1;
+      color: #a4133c;
+      font-weight: 600;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      position: relative;
+      z-index: 10;
+      min-height: 50px;
+    }
+
+    button {
+      position: relative;
+      z-index: 10;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    #btn-maaf {
+      background: #ff4d6d;
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(255, 77, 109, 0.35);
+    }
+
+    #btn-maaf:hover {
+      transform: translateY(-2px);
+      background: #e01e37;
+    }
+
+    #btn-enggak {
+      background: #e9ecef;
+      color: #495057;
+    }
+
+    .response {
+      margin-top: 18px;
+      font-weight: 600;
+      color: #a4133c;
+      min-height: 24px;
+      line-height: 1.5;
+    }
+
+    .footer-note {
+      margin-top: 16px;
+      font-size: 0.86rem;
+      color: #6c757d;
+    }
+
+    .floating-heart {
+      position: fixed;
+      bottom: -30px;
+      font-size: 20px;
+      animation: floatUp 4.5s linear forwards;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">Dari: fikacantikimut</div>
+
+    <div class="photo-gallery">
+      <div class="photo-frame">
+        <img src="foto1.jpeg" alt="Foto kenangan 1" />
+      </div>
+      <div class="photo-frame">
+        <img src="foto2.jpeg" alt="Foto kenangan 2" />
+      </div>
+      <div class="photo-frame">
+        <img src="foto3.jpeg" alt="Foto kenangan 3" />
+      </div>
+    </div>
+
+    <div class="heart"></div>
+    <h1> untuk orang yang pernah aku jadiin harapan terakhir aku</h1>
+
+    <div class="message-box">
+      <p id="pesan">
+        aku minta maaf kalo selama ini aku jadi orang yang ribet, trllu banyak mau,terlalu banyak mikir, atau kadang bikin kamu cape ngadepin aku. aku sadar mungkin cara aku nunjukin rasa sayang itu berlebihan, jd posesif, gampang overthinking, gampang nangis sm perubahan sekecil apapun dr km, jd pgn selalu di perhatiin kmu,bukan karna aku mau nyusahin kamu, tapi karna aku sesayang itu aku sama kamu, aku takut kehilangan kamu. maaf kesannya aku egois. takut suatu hari km ninggalim aku, takut kalo aku ga cukup baik buat nemenin kamu. mangkannya jadi overthinking, jadi nanya hal yang sama berkali kali, atau ngambek karna hal kecil, aku tau itu ga selalu enak buat kamu hadapin, dan aku minta maaf bgt soal itu. aku cuma pengen kamu tau, semua itu datang karna aku tulus sayang sama kamu, aku ngerasa nyaman, aku ngerasa tenang kalo sama kamu, dan aku gamau kehilangan org yg udh bikin aku sebahagia ini. mungkin cara aku belum sempurna, aku masi banyak kurangnya, tapi perasaan aku ke km serius. makasi karna smpe skrng km msi mau sabar,masi mau dngrin aku, masi mau nmnin aku walaupun ak srg bkin km spusing. aku bersyukur bgt pnya km, dn aku janji bkln bljr jd lbh baik lg, lebi dewasa dan ga nyusahin kamu lagi.
+      </p>
+
+      <p>
+        maaf aku menyerah dalam hubungan kita, sakit rasanya jika hrs berjuang mempertahankan hubungan ini sendirian, setiap lelahmu aku selalu mengerti bahkan disaat km melakukan hal yang tidak aku sukai kmu memintaku untuk memaklumi hal itu berulang kalii sampai aku memendam semuanya sendiri, di saat aku menginginkan penjelasan atas perbuatannmu kmu mlh bilg klo aku cm bisa mrah2 nangis2 gjls tnpa ngertiin kmu, pdhal sebelum aku meminta penjelasan itu aku sudah berfikir ribuan kali untuk menanyakan itu, dan bahkan sebelum aku menyerah aku msih mmberimu pilihan, pilih aku dan jauhi hal yang membuat hubungan kita renggang atau bersikap seperti biasa tapi aku yang akan pergi, dan ternyata km lbih memilih bersikap seperti biasa tpi tdk ingin meninggalkanku? kmu mw aku sehancur apa jika aku terus bertahan smpai nanti? lebih baik aku pergi dan membiarkanmu hidup dengan dunia bebasmu, aku tidak pernah membencimu aku hanya menyesal knp aku hrs menaruh perasaan dan fersi terbaikku pdamu.
+      </p>
+
+      <p>
+        Mungkin akupun belum cukup baik untuk menjadi (rumahmu).di tengah begitu banyak hal yg sedang kamu hadapi, kadang kamu memilih diam. Tidak apa apa . Aku akan tetap belajar memahami setiap lelah mu, tanpa memaksamu bercerita sebab yang ingin kulakukan ( bukan sekedar menemanimu, tetapi menjadi seseorang yang membuatmu merasa tidak harus menghadapi semuanya sendirian .
+      </p>
+
+      <p>
+        terima kasih telah menjadi baian terindah ditahun ini, i love you more than you know
+      </p>
+
+      <p>
+        terimaksih untuk semua yang pernah kamu kasih ke aku, untuk waktu yang kamu luangin, perhatian yang pernah kamu kasih, tawa yang pernah kita bagus, dan semua kenangan yang sampai sekarang masih aku simpan. aku ga tau nanti akhirnya kita bakal jadi apa, tapi aku tau satu hal, pernah mengenal kamu adalah salah satu bagian yang akan selalu punya tempat sendiri di ingatan aku. mungkin suatu saat aku bisa terbiasa tanpa kamu, tapi bukan berarti aku akan lupa bagaimana rasanya ketika kamu masih ada. terimakasih yaa, sudah menjadi seseorang yang begitu berarti buat aku
+      </p>
+
+      <p>
+        aku tulus berharap semoga waktu bisa membentuk mu menjadi pria yang jauh lebih mengerti cara menghargai ketulusan, perjuangan pasangan dan paham bagaimana cara menjalin hubungan. atas setiap ucapan dan tindakan temukan dan cintailah wanita yang benar benar sesuai dengan apa yang kamu cari, agar kamu bisa merasakan kebahagiaan utuh yang mungkin tidak peenah kamu temhkan saat bersama ku
+      </p>
+
+      <p class="spirit-note">
+        Semangat terus ya buat jalanin hari-hari kamu, jangan lupa jaga diri, makan, dan istirahat. Ada semangat dari sumala buat kamu biar makin kuat dan lancar terus urusannya! ✨💪❤️
+      </p>
+    
+
+  
+
+    <div class="response" id="response"></div>
+    <div class="footer-note">Dari fikacantikimut untuk pacarkutercyintah 💕</div>
+  </div>
+
+  <script>
+    const btnMaaf = document.getElementById("btn-maaf");
+    const btnEnggak = document.getElementById("btn-enggak");
+    const response = document.getElementById("response");
+
+    function spawnHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("floating-heart");
+      const icons = ["❤️", "💖", "💕", "🥰", "✨"];
+      heart.textContent = icons[Math.floor(Math.random() * icons.length)];
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (18 + Math.random() * 18) + "px";
+      heart.style.animationDuration = (3.5 + Math.random() * 2.5) + "s";
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 6000);
+    }
+
+    setInterval(spawnHeart, 450);
+
+    btnMaaf.addEventListener("click", () => {
+      response.textContent = "Makasih banyak ya pacarkutercyintah udah sabar, fikacantikimut sayang banget sama kamu 🤗💘";
+      for (let i = 0; i < 15; i++) {
+        setTimeout(spawnHeart, i * 80);
+      }
+    });
+
+    function moveButton() {
+      const x = (Math.random() - 0.5) * 200;
+      const y = (Math.random() - 0.5) * 120;
+      btnEnggak.style.transform = translate(${x}px, ${y}px);
+      response.textContent = "Eits, nggak bisa diklik! Maafin fikacantikimut dong 🥺";
+    }
+
+    btnEnggak.addEventListener("mouseover", moveButton);
+    btnEnggak.addEventListener("click", moveButton);
+  </script>
+</body>
+</html>
